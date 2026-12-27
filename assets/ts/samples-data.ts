@@ -2,8 +2,8 @@ import { CodeSamplesMap } from './types';
 
 export const codeSamples: CodeSamplesMap = {
   go: {
-    filename: 'examples/go/Earthfile',
-    repoUrl: 'https://github.com/earthbuild/earthbuild/tree/main/examples/go',
+    filename: 'go/Earthfile',
+    repoUrl: 'https://github.com/EarthBuild/examples/tree/main/go',
     metrics: {
       cachedTime: '1.1s',
       editTime: '1.8s',
@@ -158,8 +158,8 @@ export const codeSamples: CodeSamplesMap = {
     ],
   },
   cpp: {
-    filename: 'examples/cpp/Earthfile',
-    repoUrl: 'https://github.com/earthbuild/earthbuild/tree/main/examples/cpp',
+    filename: 'cpp/Earthfile',
+    repoUrl: 'https://github.com/EarthBuild/examples/tree/main/cpp',
     metrics: {
       cachedTime: '0.9s',
       editTime: '2.6s',
@@ -309,8 +309,8 @@ export const codeSamples: CodeSamplesMap = {
     ],
   },
   python: {
-    filename: 'examples/python/Earthfile',
-    repoUrl: 'https://github.com/earthbuild/earthbuild/tree/main/examples/python',
+    filename: 'python/Earthfile',
+    repoUrl: 'https://github.com/EarthBuild/examples/tree/main/python',
     metrics: {
       cachedTime: '0.8s',
       editTime: '1.8s',
@@ -419,8 +419,8 @@ export const codeSamples: CodeSamplesMap = {
     ],
   },
   rust: {
-    filename: 'examples/rust/Earthfile',
-    repoUrl: 'https://github.com/earthbuild/earthbuild/tree/main/examples/rust',
+    filename: 'rust/Earthfile',
+    repoUrl: 'https://github.com/EarthBuild/examples/tree/main/rust',
     metrics: {
       cachedTime: '1.4s',
       editTime: '4.2s',
@@ -570,8 +570,8 @@ export const codeSamples: CodeSamplesMap = {
     ],
   },
   zig: {
-    filename: 'examples/zig/Earthfile',
-    repoUrl: 'https://github.com/earthbuild/earthbuild/tree/main/examples/zig',
+    filename: 'zig/Earthfile',
+    repoUrl: 'https://github.com/EarthBuild/examples/tree/main/zig',
     metrics: {
       cachedTime: '0.7s',
       editTime: '1.6s',
@@ -729,8 +729,8 @@ export const codeSamples: CodeSamplesMap = {
     ],
   },
   typescript: {
-    filename: 'examples/typescript-node/Earthfile',
-    repoUrl: 'https://github.com/earthbuild/earthbuild/tree/main/examples/typescript-node',
+    filename: 'typescript-node/Earthfile',
+    repoUrl: 'https://github.com/EarthBuild/examples/tree/main/typescript-node',
     metrics: {
       cachedTime: '1.2s',
       editTime: '2.8s',
@@ -876,8 +876,8 @@ export const codeSamples: CodeSamplesMap = {
     ],
   },
   js: {
-    filename: 'examples/js/Earthfile',
-    repoUrl: 'https://github.com/earthbuild/earthbuild/tree/main/examples/js',
+    filename: 'js/Earthfile',
+    repoUrl: 'https://github.com/EarthBuild/examples/tree/main/js',
     metrics: {
       cachedTime: '0.9s',
       editTime: '1.8s',
@@ -979,8 +979,8 @@ export const codeSamples: CodeSamplesMap = {
     ],
   },
   java: {
-    filename: 'examples/java/Earthfile',
-    repoUrl: 'https://github.com/earthbuild/earthbuild/tree/main/examples/java',
+    filename: 'java/Earthfile',
+    repoUrl: 'https://github.com/EarthBuild/examples/tree/main/java',
     metrics: {
       cachedTime: '1.5s',
       editTime: '3.4s',
